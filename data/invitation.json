@@ -1,101 +1,101 @@
 {
-  "Meta": {
-    "Title": "Aahil & Rofina Banu | Wedding Invitation",
-    "CoupleHeadline": "Aahil & Rofina Banu",
-    "Description": "Join us to celebrate the wedding of Aahil R and Rofina Banu M on 18 January 2027.",
-    "URL": "https://fahad-weds-samar.com",
-    "ThemeColor": "#FFF5F5",
-    "OgImage": "/static/images/couple-illustration.png",
-    "OgImageFull": "https://fahad-weds-samar.com/static/images/couple-illustration.png",
-    "OgImageAlt": "Aahil R & Rofina Banu M Wedding Invitation"
-  },
-  "Quran": {
-    "Surah": "Surah Ar-Rum 30:21",
-    "Arabic": "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ",
-    "Translation": "And among His signs is that He created for you mates from among yourselves, that you may dwell in tranquility with them; and He placed between you love and mercy. Verily in that are signs for a people who reflect."
-  },
-  "Bismillah": {
-    "Arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
-    "Translation": "In the Name of Allah, the Most Gracious, the Most Merciful"
-  },
-  "Greeting": {
-    "Honorific": "Assalamu Alaikum Wa Rahmatullahi Wa Barakatuh",
-    "IntroLine": "Together with their beloved families",
-    "SubIntro": "request the honour of your presence and warm prayers to celebrate the wedding reception of"
-  },
-  "Groom": {
-    "Name": "Aahil R",
-    "Title": "Groom",
-    "Father": "",
-    "Mother": "",
-    "Prefix": "Son of",
-    "Tagline": "Embracing a new chapter under Allah's divine grace",
-    "Initial": "A"
-  },
-  "Bride": {
-    "Name": "Rofina Banu M",
-    "Title": "Bride",
-    "Father": "",
-    "Mother": "",
-    "Prefix": "Daughter of",
-    "Tagline": "Stepping into a lifetime of love, peace, and serenity",
-    "Initial": "R"
-  },
-  "Event": {
-    "Badge": "Insha Allah",
-    "Type": "Wedding",
-    "DateDisplay": "Monday, 18 January 2027",
-    "HijriDisplay": "",
-    "TimeDisplay": "10:30 AM to 12:30 PM (IST)",
-    "ISODatetime": "2027-01-18T10:30:00+05:30",
-    "CountdownTimestamp": "2027-01-18T10:30:00+05:30",
-    "CalendarStart": "20270118T050000Z",
-    "CalendarEnd": "20270118T070000Z"
-  },
-  "Venue": {
-    "Name": "Sixth Start Inn",
-    "City": "Uttamapalayam",
-    "Region": "Theni District, Tamil Nadu",
-    "Pincode": "625533",
-    "FullAddress": "Sixth Start Inn, No. 06, Southratha Veedhi, Bypass Road, Uttamapalayam – 625533, Theni District.",
-    "MapsURL": "https://maps.app.goo.gl/fiwN8aRfGCA8XmwN9",
-    "EmbedQuery": "Sixth Start Inn, No. 06, Southratha Veedhi, Bypass Road, Uttamapalayam, 625533, Theni District, Tamil Nadu, India",
-    "DistanceNote": ""
-  },
-  "Dua": {
-    "Arabic": "بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
-    "Transliteration": "Bārakallāhu laka wa bāraka 'alayka wa jama'a baynakumā fī khayr",
-    "Meaning": "May Allah bless you and shower His blessings upon you and unite you in goodness.",
-    "Reference": "Sunan Abi Dawud & At-Tirmidhi"
-  },
-  "Program": [],
-  "meta": {
-    "title": "Aahil & Rofina Banu | Wedding Invitation",
-    "couple_headline": "Aahil & Rofina Banu",
-    "description": "Join us to celebrate the wedding of Aahil R and Rofina Banu M on 18 January 2027.",
-    "url": "https://fahad-weds-samar.com",
-    "theme_color": "#FFF5F5"
-  },
-  "groom": {
-    "name": "Aahil R"
-  },
-  "bride": {
-    "name": "Rofina Banu M"
-  },
-  "event": {
-    "hijri_display": "",
-    "countdown_timestamp": "2027-01-18T10:30:00+05:30"
-  },
-  "venue": {
-    "name": "Sixth Start Inn",
-    "city": "Uttamapalayam",
-    "region": "Theni District, Tamil Nadu",
-    "maps_url": "https://maps.app.goo.gl/fiwN8aRfGCA8XmwN9"
-  },
-  "dua": {
-    "arabic": "بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
-    "transliteration": "Bārakallāhu laka wa bāraka 'alayka wa jama'a baynakumā fī khayr",
-    "meaning": "May Allah bless you and shower His blessings upon you and unite you in goodness.",
-    "reference": "Sunan Abi Dawud & At-Tirmidhi"
-  }
+    "Meta": {
+        "Title": "Aahil & Rofina Banu | Wedding Invitation",
+        "CoupleHeadline": "Aahil & Rofina Banu",
+        "Description": "Join us to celebrate the wedding of Aahil R and Rofina Banu M on 18 January 2027.",
+        "URL": "https://fahad-weds-samar.com",
+        "ThemeColor": "#FFF5F5",
+        "OgImage": "/static/images/couple-illustration.png",
+        "OgImageFull": "https://fahad-weds-samar.com/static/images/couple-illustration.png",
+        "OgImageAlt": "Aahil R & Rofina Banu M Wedding Invitation"
+    },
+    "Quran": {
+        "Surah": "Surah Ar-Rum 30:21",
+        "Arabic": "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ",
+        "Translation": "And among His signs is that He created for you mates from among yourselves, that you may dwell in tranquility with them; and He placed between you love and mercy. Verily in that are signs for a people who reflect."
+    },
+    "Bismillah": {
+        "Arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+        "Translation": "In the Name of Allah, the Most Gracious, the Most Merciful"
+    },
+    "Greeting": {
+        "Honorific": "Assalamu Alaikum Wa Rahmatullahi Wa Barakatuh",
+        "IntroLine": "Together with their beloved families",
+        "SubIntro": "request the honour of your presence and warm prayers to celebrate the wedding reception of"
+    },
+    "Groom": {
+        "Name": "Aahil R",
+        "Title": "Groom",
+        "Father": "",
+        "Mother": "",
+        "Prefix": "Son of",
+        "Tagline": "Embracing a new chapter under Allah's divine grace",
+        "Initial": "A"
+    },
+    "Bride": {
+        "Name": "Rofina Banu M",
+        "Title": "Bride",
+        "Father": "",
+        "Mother": "",
+        "Prefix": "Daughter of",
+        "Tagline": "Stepping into a lifetime of love, peace, and serenity",
+        "Initial": "R"
+    },
+    "Event": {
+        "Badge": "Insha Allah",
+        "Type": "Wedding",
+        "DateDisplay": "Monday, 18 January 2027",
+        "HijriDisplay": "",
+        "TimeDisplay": "10:30 AM to 12:30 PM (IST)",
+        "ISODatetime": "2027-01-18T10:30:00+05:30",
+        "CountdownTimestamp": "2027-01-18T10:30:00+05:30",
+        "CalendarStart": "20270118T050000Z",
+        "CalendarEnd": "20270118T070000Z"
+    },
+    "Venue": {
+        "Name": "Sixth Star Inn",
+        "City": "Uttamapalayam",
+        "Region": "Theni District, Tamil Nadu",
+        "Pincode": "625533",
+        "FullAddress": "Sixth Star Inn, No. 06, Southratha Veedhi, Bypass Road, Uttamapalayam – 625533, Theni District.",
+        "MapsURL": "https://maps.app.goo.gl/fiwN8aRfGCA8XmwN9",
+        "EmbedQuery": "Sixth Star Inn, No. 06, Southratha Veedhi, Bypass Road, Uttamapalayam, 625533, Theni District, Tamil Nadu, India",
+        "DistanceNote": ""
+    },
+    "Dua": {
+        "Arabic": "بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
+        "Transliteration": "Bārakallāhu laka wa bāraka 'alayka wa jama'a baynakumā fī khayr",
+        "Meaning": "May Allah bless you and shower His blessings upon you and unite you in goodness.",
+        "Reference": "Sunan Abi Dawud & At-Tirmidhi"
+    },
+    "Program": [],
+    "meta": {
+        "title": "Aahil & Rofina Banu | Wedding Invitation",
+        "couple_headline": "Aahil & Rofina Banu",
+        "description": "Join us to celebrate the wedding of Aahil R and Rofina Banu M on 18 January 2027.",
+        "url": "https://fahad-weds-samar.com",
+        "theme_color": "#FFF5F5"
+    },
+    "groom": {
+        "name": "Aahil R"
+    },
+    "bride": {
+        "name": "Rofina Banu M"
+    },
+    "event": {
+        "hijri_display": "",
+        "countdown_timestamp": "2027-01-18T10:30:00+05:30"
+    },
+    "venue": {
+        "name": "Sixth Star Inn",
+        "city": "Uttamapalayam",
+        "region": "Theni District, Tamil Nadu",
+        "maps_url": "https://maps.app.goo.gl/fiwN8aRfGCA8XmwN9"
+    },
+    "dua": {
+        "arabic": "بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
+        "transliteration": "Bārakallāhu laka wa bāraka 'alayka wa jama'a baynakumā fī khayr",
+        "meaning": "May Allah bless you and shower His blessings upon you and unite you in goodness.",
+        "reference": "Sunan Abi Dawud & At-Tirmidhi"
+    }
 }
