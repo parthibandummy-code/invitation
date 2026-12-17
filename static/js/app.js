@@ -44,13 +44,10 @@
     if (!openInvitationBtn) return;
 
     openInvitationBtn.addEventListener('click', function () {
-      // 1. Resume background music ONLY if user previously saved preference as 'playing'
-      try {
-        const savedMusicPref = localStorage.getItem('wedding_music_pref');
-        if (savedMusicPref === 'playing') {
-          startBackgroundMelody();
-        }
-      } catch (_) {}
+      // 1. Start background music automatically (this click is the user gesture browsers require)
+      if (!audioPlaying) {
+        startBackgroundMelody();
+      }
 
       // 2. Play gentle opening chime
       playSealChime();
@@ -101,15 +98,9 @@
       e.stopPropagation();
       if (audioPlaying) {
         pauseAudio();
-        try {
-          localStorage.setItem('wedding_music_pref', 'paused');
-        } catch (_) {}
         showToast('🎵 Background music paused');
       } else {
         startBackgroundMelody();
-        try {
-          localStorage.setItem('wedding_music_pref', 'playing');
-        } catch (_) {}
         showToast('🎶 Playing wedding background melody');
       }
     });
