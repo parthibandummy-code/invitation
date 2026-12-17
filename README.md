@@ -1,6 +1,6 @@
-# 💍 Muhammed Fahad & Samar Salman — Wedding Invitation
+# 💍 Aahil & Rofina banu Salman — Wedding Invitation
 
-A digital wedding invitation website crafted for **Muhammed Fahad** and **Samar Salman** to celebrate their wedding reception on **Sunday, 29 November 2026** at the **GLAMORRA International Convention Centre**, Pookkottumpadam, Kerala.
+A digital wedding invitation website crafted for **Aahil** and **Rofina banu Salman** to celebrate their wedding reception on **Sunday, 29 November 2026** at the **GLAMORRA International Convention Centre**, Pookkottumpadam, Kerala.
 
 Built with a **luxury + romantic + Islamic + minimal + elegant** visual aesthetic, prioritizing mobile-first guest experiences, smooth animations, and clean separation between Go backend, HTML templates, CSS, JavaScript, and JSON data.
 
@@ -19,7 +19,7 @@ wedding-invitation/
 │       ├── envelope.html         # Interactive royal wax seal & cover screen
 │       ├── hero.html             # Bismillah calligraphy & Surah Ar-Rum ayah
 │       ├── parents.html          # Families' blessings and invitations
-│       ├── couple.html           # Groom (Muhammed Fahad) & Bride (Samar Salman)
+│       ├── couple.html           # Groom (Aahil) & Bride (Rofina banu Salman)
 │       ├── event.html            # Wedding reception details, time & itinerary
 │       ├── countdown.html        # Live ticking countdown to 29 November 2026
 │       ├── venue.html            # GLAMORRA Convention Centre, map & navigation
@@ -60,8 +60,8 @@ wedding-invitation/
    - Prophetic wedding prayer: *“Barakallahu laka wa baraka 'alayka wa jama'a baynakuma fee khayr”*.
 
 4. **Couple & Family Presentation**:
-   - **Groom**: Muhammed Fahad (S/o Mr Aboobacker CK & Ms Sulaikha M)
-   - **Bride**: Samar Salman (D/o Mr Salman N & Ms Naseera C)
+   - **Groom**: Aahil (S/o Mr Aboobacker CK & Ms Sulaikha M)
+   - **Bride**: Rofina banu Salman (D/o Mr Salman N & Ms Naseera C)
    - Interlocking gold arabesque monogram and union symbol.
 
 5. **Reception Details & Program Itinerary**:
